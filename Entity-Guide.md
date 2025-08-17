@@ -124,4 +124,18 @@ The AI condition to check for when wanting to trigger an AI trigger target. The 
 
 [[env_beamfx]]
 
+[[env_beverage]]
+
+[[env_blood]]
+
+[[env_blackandwhite]]
+
+[[env_blackhole]]
+
+[[env_blur]]
+
+[[env_bubbles]]
+
+[[env_cable]]
+
 [[worldspawn]]
