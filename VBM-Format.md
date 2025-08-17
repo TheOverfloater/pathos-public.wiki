@@ -17,3 +17,5 @@ Note: Models converted this way WILL NOT have vertex weights. For those, you nee
 Every VBM model is mostly the exact same as GoldSrc models, but you need to set up the proper directories described in the [[File Formats]] page. You can set up a sequence file called "reference_frame.smd" in your model's source folder, which defines the neutral bind pose. Every model should have this file to tell it what the bind pose of the model is, as this is required for vertex weights. If this file is not present, the compiler will use the neutral pose sourced from the various SMD files loaded.
 
 I generally just copy a reference smd file, and open it up. Then, I look for the line starting with "triangles" and delete everything after that. I recommend always taking a reference smd that stores the skinned parts, if your reference SMDs do not have the same base pose.
+
+For more information on how to compile using the VBM Compiler, please see [[VBM Compiler]] page.
