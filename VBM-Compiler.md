@@ -1,5 +1,3 @@
-# vbmcompiler usage
-
 The VBM Compiler tool is basically Pathos's version of the studiomdl application that GoldSrc uses. As such, it is also perfectly capable of producing HL1 MDL files for use in GoldSrc, should you wish to use it as.
 
 Pathos uses the same SMD and VTA data as Source 1 models, so you need those export tools for your animation/modelling program to have these features. I recommend the tools created by CannonFodder, as those are the ones I use personally.
