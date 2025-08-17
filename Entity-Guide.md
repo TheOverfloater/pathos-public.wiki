@@ -102,4 +102,14 @@ The AI condition to check for when wanting to trigger an AI trigger target. The 
      - "See Any Enemy": If the NPC sees any type of enemy.
 
 # Entities
-TODO
+[[ai_flagtoggler]]
+
+[[ai_setenemy]]
+
+[[ai_setfollowtarget]]
+
+[[ai_settriggercondition]]
+
+[[ai_wandercontroller]]
+
+[[worldspawn]]
