@@ -1,4 +1,4 @@
-The Pathos Engine sports a facial animation system heavily inspired by how Source did facial animations, but the system in Pathos is far simpler in design and is more basic. Facial animations are created with the model viewer. See [[Model Viewer]] for more information.
+The Pathos Engine sports a facial animation system heavily inspired by how Source did facial animations, but the system in Pathos is far simpler in design and is more basic. Facial animations are created with the model viewer. See [[Pathos Model Viewer]] for more information.
 
 Facial flex scripts exist in two forms: Generic ones used by NPCs for normal AI states like being scared, idle, in combat, or dead. These are defined in the "expressions_human.txt" file under pathos/scripts/expressions.
 
