@@ -112,4 +112,6 @@ The AI condition to check for when wanting to trigger an AI trigger target. The 
 
 [[ai_wandercontroller]]
 
+[[ambient_oggstream]]
+
 [[worldspawn]]
