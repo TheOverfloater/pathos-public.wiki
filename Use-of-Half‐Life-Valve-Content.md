@@ -1,0 +1,5 @@
+Please note that according to the Half-Life SDK license, you are not allowed to use any Half-Life 1 content in non-Valve engine. Pathos, while similar to GoldSrc, IS NOT affiliated with Valve in any legal or copyright manner. Because of this, you cannot release any games made on Pathos that include Half-Life content. This means sounds, models, textures, sounds, etc sourced from Half-Life 1, Half-Life 2 or any other Valve game.
+
+Pathos was for this reason not designed to be a drop-in replacement for Half-Life when it comes to mods, but it's also not that difficult to move content over. Any custom entities not in Pathos would need to be rewritten from scratch in order to avoid copyright infringement. With this in mind, please consider any content borrowed from HL as being just placeholder material, and needs to be replaced prior to release.
+
+This isn't my decision, it's Valve's decision. My aim with releasing Pathos is to help those who want something similar to Half-Life, but newer, better, faster, and more versatile.
