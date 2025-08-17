@@ -5,7 +5,7 @@ This entity controls the spawnflags of an NPC. You can specify whether the flag 
  - Trigger Mode - The trigger mode determines whether a flag is enabled or disabled.
    - Disable - This flag is removed from the NPC's settings.
    - Enable - This flag will be set for the NPC.
-# Flags
+# Spawn flags
  - WaitTillSeen - NPC will not perform any combat behaviors until seen by the player.
  - Gag - The NPC will not play any idle voice lines.
  - NPCClip - NPC will not be able to cross func_npcclip entities.
