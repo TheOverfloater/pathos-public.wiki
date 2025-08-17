@@ -1,10 +1,9 @@
-# Entity Guide
 This guide features a comprehensive guide to all the entities you can find in Pathos. Thanks to TWHL for their entity guide, which I referenced while writing this document.
 
-## Shared keyvalues
+# Shared keyvalues
 Some entities share keyvalues that will be noted down here instead of featuring them multiple times in the document.
 
-### Render Mode
+## Render Mode
 Sets the render mode of the entity. Pathos supports both lit and unlit(legacy) transparent entities. The console variable r_legacytransparents enables or disables whether rendering is done using "legacy" fullbright transparent entities, or all transparent entities will have lightmapping applied to them.
 
  - Values:
@@ -24,7 +23,7 @@ Sets the render mode of the entity. Pathos supports both lit and unlit(legacy) t
    lighting applied. The lighting will also affect transparency of the surfaces.
    - "Unlit Solid": Alpha tested surfaces but without lightmapping.
 
-### Render FX
+## Render FX
 Can be used to set a special render effect on the entity, most of which affect the transparency of the entity in question. You need to set the render mode of the entity to "Texture" or "Additive" for this to have any effect.
  - Values:
     - "Normal": No render effect.
@@ -69,7 +68,7 @@ Can be used to set a special render effect on the entity, most of which affect t
 	- "No VIS checks": The entity will have no VIS checks done for it, meaning it will be visible across 
 	all the level.
 
-### Light style/Appearance
+## Light style/Appearance
 This is the same as it was in Half-Life, except in Pathos you need to use dynamic lights to have switchable and/or animated lighting in your level. Pathos does not support HLRAD-based switchable lighting due to issues with performance and half the surfaces not getting their lightmaps updated on more complex levels.
 
  - Values:
@@ -102,5 +101,5 @@ The AI condition to check for when wanting to trigger an AI trigger target. The 
      - "See Player, Not In Combat": If the NPC sees the player while not in combat.
      - "See Any Enemy": If the NPC sees any type of enemy.
 
-## Entities
+# Entities
 TODO
