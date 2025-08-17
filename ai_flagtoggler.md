@@ -19,3 +19,5 @@ This entity controls the spawnflags of an NPC. You can specify whether the flag 
  - Corpse disappears when not seen - The NPC's corpse will vanish when not in the player's view.
  - Don't drop weapon when killed - The NPC will not drop any of their weapons upon death.
  - No pushing by player or others - Other NPCs and the player cannot nudge this NPC to get out of the way.
+
+[[Category:Entities]]
