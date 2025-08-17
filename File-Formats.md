@@ -19,7 +19,18 @@ Sprites will be located under "pathos/sprites", and are expected to be the same 
 PMF(Pathos Material File) files will be located in the specified folers. These script define the basic properties of textures loaded by the engine. They can specify multiple textures. All world/model resources look for PMF files that specify the path to the individual images that need to be loaded.
  
 # Level formats:
-Pathos supports the Half-Life 1 BSP format(Version 30), as well as the Pathos BSP V1 and V2 format. The vluzacn compilers shipped with Pathos will compile the levels with the Pathos format. BSP V30 and Pathos BSP V1 are considered legacy at this point and are not actively used.
+Pathos's compilers are a modified version of VLuzacn's HL tools, which were based on Zoner's HL tools. These output a BSP with the modified Pathos BSP V2 format, which enables larger map sizes and more resources to be used. For this purpose, I have a number of compile scripts, located under the pathos/sources folder. The best way  to compile levels is to export the .map files into the pathos/sources/compile folder, and use one of the compile scripts to compile the levels.
+ 
+### HL1BSP:
+Pathos still supports HL1BSP due to legacy support reasons, but I generally don't believe you have any reason to stick to this format.
+
+### Pathos BSP Version 1 and 2
+Pathos's BSP format is an extension of the Half-Life 1 BSP format, with bigger datatypes that allow virtually unlimited maps in terms of complexity and detail. This map format also supports storing special lightmaps that enable bump mapping and specular highlights. Pathos BSP Version 1 is considered legacy, and is not actively used or supported.
+
+> [!NOTE]
+> It is generally best advised to not go too far beyond the +-4096 coordinates limit, as
+> due to precision issues with the BSP format, small texture scales can cause issues that
+> can make your compiles fail.
  
 # Shaders:
 Pathos's shader code takes BSS(Branching Shader Script) scripts, which are located under "pathos/scripts/shaders". These are the shaders on which the engine components rely for rendering. The script language used is relatively easy to understand, and is used to splice a single shader file into many permutations using what are called "Determinators".
