@@ -4,3 +4,5 @@ This entity can be used to specify an enemy NPC for another. If triggered, the N
  - Name - Name of this entity.
  - Target - The NPC to set the enemy for.
  - Enemy's Name - Targetname of the NPC to set as the enemy.
+# Relevant Pages
+[[Entity Guide]]
