@@ -7,3 +7,5 @@ Enables, toggles or disables wandering NPC behavior. This works for friendly wan
    - Toggle - Behavior is toggled depending on what it is set for in the NPC at the moment.
    - Enable - Wandering behavior is explicitly enabled.
    - Disable - Wandering behavior is explicitly disabled.
+# Relevant Pages
+[[Entity Guide]]
