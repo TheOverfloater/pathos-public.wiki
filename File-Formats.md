@@ -16,7 +16,7 @@ Model textures will always be searched under this path:
 Sprites will be located under "pathos/sprites", and are expected to be the same format as Half-Life 1 sprites.
  
 # PMF files:
-PMF(Pathos Material File) files will be located in the specified folers. These script define the basic properties of textures loaded by the engine. They can specify multiple textures. All world/model resources look for PMF files that specify the path to the individual images that need to be loaded.
+PMF(Pathos Material File) files will be located in the specified folers. These script define the basic properties of textures loaded by the engine. They can specify multiple textures. All world/model resources look for PMF files that specify the path to the individual images that need to be loaded. See [[Pathos Material File Format]] for details.
  
 # Level formats:
 Pathos's compilers are a modified version of VLuzacn's HL tools, which were based on Zoner's HL tools. These output a BSP with the modified Pathos BSP V2 format, which enables larger map sizes and more resources to be used. For this purpose, I have a number of compile scripts, located under the pathos/sources folder. The best way  to compile levels is to export the .map files into the pathos/sources/compile folder, and use one of the compile scripts to compile the levels.
