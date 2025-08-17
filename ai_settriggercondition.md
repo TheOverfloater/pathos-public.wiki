@@ -1,6 +1,6 @@
 Sets the AI trigger conditions on an NPC. This will override any AI trigger conditions you previously set on the NPC entity itself.
 
-# Keyvalues:
+# Keyvalues
  - Name - Name of this entity.
  - Target - Target entity's name.
  - Trigger Target - Target entity to trigger upon AI condition being met.
