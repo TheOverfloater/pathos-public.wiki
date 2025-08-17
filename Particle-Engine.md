@@ -1,6 +1,3 @@
-# Particle engine
-
-# Description
 The Pathos particle engine is a heavily advanced version of what was once in Trinity. The particle script format has been totally updated to provide a far more descriptive and user-friendly way of defining particle behavior.
 
 Particle scripts are located under the path:
