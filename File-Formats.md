@@ -33,7 +33,7 @@ Pathos's BSP format is an extension of the Half-Life 1 BSP format, with bigger d
 > can make your compiles fail.
  
 # Shaders:
-Pathos's shader code takes BSS(Branching Shader Script) scripts, which are located under "pathos/scripts/shaders". These are the shaders on which the engine components rely for rendering. The script language used is relatively easy to understand, and is used to splice a single shader file into many permutations using what are called "Determinators".
+Pathos's shader code takes BSS(Branching Shader Script) scripts, which are located under "pathos/scripts/shaders". These are the shaders on which the engine components rely for rendering. The script language used is relatively easy to understand, and is used to splice a single shader file into many permutations using what are called "Determinators". See [[Shaders]] for details.
  
 # Decals:
 Decal textures are stored under "textures/decals". These decals require the color that marks transperency to be an RGB value of 128, 128, 128. Alpha values on the original surface, such as gating, etc will be removed by the engine. The script that defines the decals is located under "pathos/scripts/decal_list.txt".
