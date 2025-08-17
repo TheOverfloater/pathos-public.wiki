@@ -13,7 +13,6 @@ An entity very similar to the one from Half-Life 1, ambient_generic is your go-t
  - Spin down time (0-100) - Time it takes for the pitch to reach minimum when triggered off.
  - Custom Radius - If set, this'll override the radius set in spawn flags, and use this value instead.
  - Emitter Entity - Specify a point entity which emits the sound instead of the ambient_generic.
-
 # Spawn flags
  - Play Everywhere - If set, the sound will be played regardless of player position as a 2D sound.
  - Small Radius - The sound will have a radius of 512 units.
@@ -28,3 +27,5 @@ An entity very similar to the one from Half-Life 1, ambient_generic is your go-t
  - No occlusion dimming - The sound will not be dimmed if blocked by a wall.
  - Dim other sounds - Other sounds will be dimmer while this sound plays.
  - Mute all other sounds - If triggered to play, all other sounds will be muted off.
+# Relevant Pages
+[[Entity Guide]]
