@@ -11,3 +11,6 @@ Pathos officially started in 2016 with a few classes implemented, but in 2018 pr
 
 ## Recent Developments
 Pathos saw heavy development between 2018 and 2022, where the bulk of the engine code was written, and then since 2022 it's been mostly undergoing either bugfixing or the addition of some new features that were requested by people who want to use the engine, or from contributors who added custom code. Lately since 2024 it's mostly been undergoing maintenance and a slow trickling in of new features and tools to replace any remaining Valve content. A recent new addition was that of the VBM compiler in 2025. Future planned features are a BSP viewer, and a particle editor.
+
+# External Links
+[[Developer diary videos of Pathos's development|https://www.youtube.com/playlist?list=PLQnXkjA1l7uamgh8_ZnrFPSQxm1Kr91oA]]
